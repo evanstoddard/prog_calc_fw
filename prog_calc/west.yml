@@ -16,4 +16,5 @@ manifest:
         # strictly needed by the application.
         name-allowlist:
           - cmsis      # required by the ARM port
+          - lvgl
 #          - hal_nordic

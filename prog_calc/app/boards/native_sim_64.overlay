@@ -1,0 +1,17 @@
+/ {
+
+    chosen {
+        zephyr,display = &display;
+    };
+
+    display: display {
+        compatible = "zephyr,sdl-dc";
+        height = <240>;
+        width = <400>;
+    };
+
+};
+
+&sdl_dc {
+    status = "disabled";
+};

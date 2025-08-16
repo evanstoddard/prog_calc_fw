@@ -10,6 +10,11 @@
 
 #include <zephyr/logging/log.h>
 
+#include <zephyr/kernel.h>
+
+#include "screens/main_screen.h"
+#include "widgets/status_bar.h"
+
 /*****************************************************************************
  * Definitions
  *****************************************************************************/
@@ -33,7 +38,15 @@ LOG_MODULE_REGISTER(main);
  */
 int main(void)
 {
-    LOG_INF("Hello, Zephyr!");
+
+    status_bar_init();
+    main_screen_init();
+
+    while (true)
+    {
+        /* lv_timer_handler(); */
+        k_msleep(10);
+    }
 
     return 0;
 }
